@@ -69,8 +69,8 @@ flowchart LR
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/noormangi17/ASL-Alphabet-Recognition.git
+cd ASL-Alphabet-Recognition
 ```
 
 ### 2. Create an environment and install dependencies

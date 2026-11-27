@@ -111,18 +111,20 @@ Show a hand sign (A–Z) to the webcam and the predicted letter appears on scree
 
 ## 📈 Results
 
-Test-set results (20 % hold-out):
+Test-set results (20 % hold-out, 6,240 test samples, 240 per letter):
 
-| Model | Accuracy | Macro F1 |
-|-------|:--------:|:--------:|
-| Dummy (baseline) | XX.X % | XX.X % |
-| Logistic Regression | XX.X % | XX.X % |
-| K-Nearest Neighbours | XX.X % | XX.X % |
-| SVM (RBF) | XX.X % | XX.X % |
-| **Random Forest** | **XX.X %** | **XX.X %** |
+| Model | Accuracy | Precision | Recall | F1-Score |
+|-------|:--------:|:---------:|:------:|:--------:|
+| **K-Nearest Neighbors** | **98.37 %** | **98.39 %** | **98.37 %** | **98.37 %** |
+| Random Forest | 98.30 % | 98.31 % | 98.30 % | 98.30 % |
+| Logistic Regression | 98.09 % | 98.13 % | 98.09 % | 98.10 % |
+| SVM (RBF) | 98.04 % | 98.08 % | 98.04 % | 98.04 % |
+| Decision Tree | 96.25 % | 96.26 % | 96.25 % | 96.25 % |
+| Baseline (Most Frequent) | 3.85 % | 0.15 % | 3.85 % | 0.28 % |
+
+KNN performed best, with Random Forest, Logistic Regression and SVM within about 0.3 %. The hardest letters for all models are **M** and **N** (F1 ≈ 0.90–0.92), which look very similar in 2D landmarks.
 
 For reference, the paper this project follows reports 98.83 % accuracy with Random Forest on a 26,000-sample landmark dataset. See [`report/ASL_Project_Report.pdf`](report/ASL_Project_Report.pdf) for the full evaluation, error analysis and leakage audit.
-
 ## ⚠️ Limitations
 
 - Recognises **static** letters only (J and Z involve motion in real ASL).
@@ -146,9 +148,9 @@ For reference, the paper this project follows reports 98.83 % accuracy with Rand
 
 | Name | Role |
 |------|------|
-| _Your name_ | Team Lead |
-| _Member 2_ | Member |
-| _Member 3_ | Member |
+| _Fateh Noor_ | Team Lead |
+| _Shabab Zahra_ | Member |
+
 
 Course instructor: **Dr Zakriya**, Sukkur IBA University.
 

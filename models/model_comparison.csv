@@ -1,0 +1,7 @@
+Model,Accuracy,Precision,Recall,F1-Score
+K-Nearest Neighbors,0.9837,0.9839,0.9837,0.9837
+Random Forest,0.983,0.9831,0.983,0.983
+Logistic Regression,0.9809,0.9813,0.9809,0.981
+SVM (RBF),0.9804,0.9808,0.9804,0.9804
+Decision Tree,0.9625,0.9626,0.9625,0.9625
+Baseline (Most Frequent),0.0385,0.0015,0.0385,0.0028

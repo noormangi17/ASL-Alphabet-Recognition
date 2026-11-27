@@ -1,0 +1,9 @@
+mediapipe
+opencv-python
+scikit-learn
+pandas
+numpy
+joblib
+matplotlib
+seaborn
+# streamlit   # uncomment only if asl_local.py is a Streamlit app

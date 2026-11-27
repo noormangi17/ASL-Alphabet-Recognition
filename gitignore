@@ -1,0 +1,23 @@
+# Conda / virtual environments
+.conda/
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Raw Kaggle dataset (large) - download separately
+asl_alphabet_train/
+asl_alphabet_test/
+archive/
+*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
